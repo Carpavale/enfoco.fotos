@@ -1,0 +1,341 @@
+/* ================= RESET ================= */
+
+body {
+    background-color: #ece0c9;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+/* ================= BLOQUE 1 ================= */
+
+.bloque1 {
+    text-align: center;
+}
+
+.barra {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    position: relative;
+}
+
+.barra img {
+    width: 30px;
+    cursor: pointer;
+}
+
+.titulo {
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 40px;
+    letter-spacing: 4px;
+    color: #675e4e;
+    margin: 0 auto;
+}
+
+/* CONTENEDOR PRINCIPAL */
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    margin: 0 auto;
+    min-height: 400px;
+    margin-bottom: 10%;
+}
+
+.container img {
+    width: 100%;
+    max-width: 720px;
+    height: auto;
+    border: 8px solid #675e4e;
+}
+
+/* ================= BLOQUE 2 ================= */
+
+.bloque2 {
+    text-align: center;
+    background-color: #a58c76;
+    padding-bottom: 50px;
+}
+
+#nos {
+    font-family: "Lora", serif;
+    font-weight: 600;
+    font-size: 60px;
+    letter-spacing: 4px;
+    color: #ece0c9;
+    padding: 70px;
+}
+
+/* ================= MENU ================= */
+
+.menu {
+    position: absolute;
+    top: 50%;
+    right: 0;
+    background-color: #bf9777;
+    padding: 25px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+
+    transform: translateY(-10px);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+.menu.open {
+    transform: translateY(0);
+    opacity: 1;
+    pointer-events: auto;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+li {
+    list-style: none;
+}
+
+a {
+    color: #ece0c9;
+    text-decoration: none;
+    font-family: "Lora", serif;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+
+/* ================= BOXES ================= */
+
+.padrebox {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    padding: 50px;
+    flex-wrap: wrap;
+}
+
+.box1, .box2, .box3 {
+    background-color: #e0d4ca;
+    width: 220px;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.box1 img, 
+.box2 img, 
+.box3 img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+.texto {
+    font-family: "Lora", serif;
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 2px;
+    color: #4b4438;
+    padding: 0 20px;
+}
+
+/* ================= BLOQUE 3 ================= */
+
+.bloque3 {
+    background-color: #493e35;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    width: 100%;
+}
+
+#proye {
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 60px;
+    letter-spacing: 2px;
+    background-color: #caba9d;
+    padding: 10px;
+    border-radius: 2px;
+}
+
+/* ================= SECCIONES ================= */
+
+.boda,
+.egreso,
+.deportes,
+.newborn,
+.estudio,
+.recibidas,
+.marca,
+.exteriores {
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+    width: 100%;
+}
+
+.boda { background-color: #e0d4ca; }
+.egreso { background-color: #a58c76; }
+.deportes { background-color: #493e35; }
+.newborn { background-color: #e0d4ca; }
+.estudio { background-color: #a58c76; }
+.recibidas { background-color: #493e35; }
+.marca { background-color: #e0d4ca; }
+.exteriores { background-color: #a58c76; }
+
+/* ================= TITULOS ================= */
+
+.title1 {
+    font-family: "Bpmf Zihi Kai Std", sans-serif;
+    font-weight: 600;
+    font-size: 50px;
+    letter-spacing: 2px;
+    color: #2d2621;
+}
+
+.title2 {
+    font-family: "Bpmf Zihi Kai Std", sans-serif;
+    font-weight: 600;
+    font-size: 50px;
+    letter-spacing: 2px;
+    color: #c7bcb4;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #493e35;
+    width: 100%;
+}
+
+.copy,
+.study {
+    font-family: "Roboto Mono", monospace;
+    letter-spacing: 2px;
+    color: #caba9d;
+    padding: 15px;
+    font-size: 20px;
+}
+
+.redes img {
+    width: 60px;
+    margin: 0 10px;
+}
+
+/* ================= ANIMACION ================= */
+
+.animar {
+    opacity: 0;
+    transform: translateY(80px);
+    transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.animar.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* -------- TABLET -------- */
+
+@media (max-width: 1024px) {
+
+    .titulo {
+        font-size: 30px;
+    }
+
+    #nos {
+        font-size: 45px;
+        padding: 40px;
+    }
+
+    .box1, .box2, .box3 {
+        width: 180px;
+        height: 180px;
+    }
+
+    .title1, .title2 {
+        font-size: 35px;
+        text-align: center;
+    }
+}
+
+/* -------- CELULAR -------- */
+
+@media (max-width: 768px) {
+
+    .barra {
+        padding: 20px;
+    }
+
+    .titulo {
+        font-size: 22px;
+        letter-spacing: 2px;
+    }
+
+    #nos {
+        font-size: 32px;
+        padding: 30px 10px;
+    }
+
+    .padrebox {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .box1, .box2, .box3 {
+        width: 90%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    .bloque3,
+    .boda,
+    .egreso,
+    .deportes,
+    .newborn,
+    .estudio,
+    .recibidas,
+    .marca,
+    .exteriores {
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .title1, .title2 {
+        font-size: 28px;
+    }
+
+    .copy, .study {
+        font-size: 16px;
+    }
+
+    .redes img {
+        width: 40px;
+    }
+}

@@ -1,0 +1,64 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #ece0c9;
+  color: #25231f;
+  text-align: center;
+}
+
+.title h1 {
+  margin: 20px 0;
+    font-size: 68px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px; /* espacio entre imágenes */
+  justify-content: center;
+  padding: 0 20px;
+}
+
+.gallery img {
+  height: auto;       /* mantener proporción natural */
+  max-width: 100%;    /* que no excedan su contenedor */
+  max-height: 350px;  /* límite opcional para que no sean muy grandes */
+  cursor: pointer;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  flex-shrink: 0;     /* evitar que se encojan */
+}
+
+.gallery img:hover {
+  opacity: 0.85;
+  transform: scale(1.05);
+}
+
+/* Lightbox */
+.lightbox {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background-color: rgba(0,0,0,0.9);
+  justify-content: center;
+  align-items: center;
+}
+
+.lightbox-img {
+  max-width: 90%;
+  max-height: 90%;
+  border-radius: 5px;
+}
+
+.close {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  color: #fff;
+  font-size: 40px;
+  font-weight: bold;
+  cursor: pointer;
+}
